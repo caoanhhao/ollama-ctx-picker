@@ -1,0 +1,18 @@
+[package]
+name = "ollama-ctx-picker"
+version = "0.1.0"
+edition = "2024"
+description = "OpenAI-compatible proxy in front of Ollama that picks a model variant by context size"
+license = "MIT"
+
+[dependencies]
+axum = "0.8"
+bytes = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+futures-util = "0.3"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["stream", "json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha1_smol = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "sync", "time"] }
