@@ -6,6 +6,7 @@ After=network.target
 ExecStart=%h/.cargo/bin/ollama-ctx-picker
 Environment=SALUKI_AUTO_LISTEN=127.0.0.1:11435
 Environment=SALUKI_AUTO_UPSTREAM=http://127.0.0.1:11434
+Environment=SALUKI_AUTO_SINGLE_MODEL=1
 Restart=on-failure
 RestartSec=5
 
